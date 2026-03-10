@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>We Are Online Canvassers | Window Care Specialists</title>
+    <meta name="description" content="Premium window care services. Experience the clarity of world-class canvassing and cleaning.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main id="snap-container">
+        <!-- Section 1: SF Aerial -->
+        <section class="snap-section" id="dream">
+            <video class="bg-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg">
+                <source src="https://player.vimeo.com/external/494252666.hd.mp4?s=2f5188f6259ce3c0e18efae9e9505a76ea0d4566&profile_id=175" type="video/mp4">
+            </video>
+            <div class="gradient-overlay"></div>
+            <div class="content">
+                <h1 class="reveal">Online Canvassers Window Cleaning</h1>
+                <p class="reveal delay-1">Elevating your perspective through immaculate window care.</p>
+                <div class="cta-container reveal delay-2">
+                    <a href="#reality" class="btn btn-primary">Discover More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Old Ranch -->
+        <section class="snap-section" id="reality">
+            <video class="bg-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg">
+                <source src="https://player.vimeo.com/external/370331493.hd.mp4?s=3ca26649171ee81f6d3284f3cc6e41525a6e87f7&profile_id=170" type="video/mp4">
+            </video>
+            <div class="gradient-overlay"></div>
+            <div class="content">
+                <h2 class="reveal">Built on Reality.</h2>
+                <p class="reveal delay-1">From the $3.2M fixer-starter home to the modern estate.</p>
+                <p class="reveal delay-2 ital">We treat every glass as a masterpiece.</p>
+                
+                <div id="multi-step-inquiry" class="reveal delay-3 glass-form-container">
+                    <!-- Progress Bar -->
+                    <div class="progress-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+
+                    <form id="inquiry-form" action="https://formspree.io/Weareonlinecanvassers@outlook.com" method="POST">
+                        <!-- Step 1: Service Type -->
+                        <div class="form-step active" data-step="1">
+                            <h3>How can we help?</h3>
+                            <div class="service-grid">
+                                <label class="service-card">
+                                    <input type="radio" name="service_type" value="Residential" required>
+                                    <span class="card-content">
+                                        <span class="title">Residential</span>
+                                        <span class="desc">Standard family homes</span>
+                                    </span>
+                                </label>
+                                <label class="service-card">
+                                    <input type="radio" name="service_type" value="Commercial" required>
+                                    <span class="card-content">
+                                        <span class="title">Commercial</span>
+                                        <span class="desc">Offices & Storefronts</span>
+                                    </span>
+                                </label>
+                                <label class="service-card">
+                                    <input type="radio" name="service_type" value="Luxury Estate" required>
+                                    <span class="card-content">
+                                        <span class="title">Luxury Estate</span>
+                                        <span class="desc">High-value properties</span>
+                                    </span>
+                                </label>
+                            </div>
+                            <div class="form-nav">
+                                <button type="button" class="btn btn-primary next-step">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Contact Info -->
+                        <div class="form-step" data-step="2">
+                            <h3>About you</h3>
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required autocomplete="email">
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Phone Number" required autocomplete="tel">
+                            </div>
+                            <div class="form-nav">
+                                <button type="button" class="btn btn-outline prev-step">Back</button>
+                                <button type="button" class="btn btn-primary next-step">Continue</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Project Details -->
+                        <div class="form-step" data-step="3">
+                            <h3>Project Details</h3>
+                            <div class="form-group">
+                                <textarea id="project" name="project" placeholder="Tell us about the project..." rows="4" required></textarea>
+                            </div>
+                            <div class="form-nav">
+                                <button type="button" class="btn btn-outline prev-step">Back</button>
+                                <button type="submit" class="btn btn-primary">Complete Inquiry</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Success Overlay -->
+                    <div id="success-overlay" class="success-overlay">
+                        <div class="success-content">
+                            <div class="check-icon">
+                                <svg viewBox="0 0 52 52">
+                                    <circle class="checkmark__circle" cx="26" cy="26" r="25" fill="none"/>
+                                    <path class="checkmark__check" fill="none" d="M14.1 27.2l7.1 7.2 16.7-16.8"/>
+                                </svg>
+                            </div>
+                            <h3>Inquiry Received</h3>
+                            <p>We've captured your details. A specialist will reach out to you within 24 hours.</p>
+                            <button type="button" class="btn btn-outline" onclick="resetInquiry()">Send Another</button>
+                        </div>
+                    </div>
+
+                    <div id="form-status" class="form-status"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 3: Street -->
+        <section class="snap-section" id="street">
+            <video class="bg-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/1546168/pexels-photo-1546168.jpeg">
+                <source src="https://player.vimeo.com/external/494252666.hd.mp4?s=2f5188f6259ce3c0e18efae9e9505a76ea0d4566&profile_id=175" type="video/mp4">
+            </video>
+            <div class="gradient-overlay"></div>
+            <div class="content">
+                <h2 class="reveal">Street Side Excellence.</h2>
+                <p class="reveal delay-1">Neighborhood standards, redefined.</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Traffic -->
+        <section class="snap-section" id="traffic">
+            <video class="bg-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/1034662/pexels-photo-1034662.jpeg">
+                <source src="https://player.vimeo.com/external/510830821.hd.mp4?s=60657929007469a71261e4799c78897ad3098794&profile_id=175" type="video/mp4">
+            </video>
+            <div class="gradient-overlay"></div>
+            <div class="content">
+                <h2 class="reveal">Moving with the City.</h2>
+                <p class="reveal delay-1">Effortless care in a fast-paced world.</p>
+            </div>
+        </section>
+
+        <!-- Section 5: Sale Sign -->
+        <section class="snap-section" id="sale">
+            <video class="bg-video" autoplay muted loop playsinline poster="https://images.pexels.com/photos/280221/pexels-photo-280221.jpeg">
+                <source src="https://player.vimeo.com/external/451000632.hd.mp4?s=5e4492652b144458a2cd7f67759d5c32857e4e16&profile_id=175" type="video/mp4">
+            </video>
+            <div class="gradient-overlay"></div>
+            <div class="content">
+                <h2 class="reveal">Maximum Value.</h2>
+                <p class="reveal delay-1">Because first impressions aren't just seen, they're felt.</p>
+                <div class="cta-container reveal delay-2">
+                    <a href="#reality" class="btn btn-outline">Start Your Project</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="minimal-footer">
+        <p>&copy; 2026 We Are Online Canvassers Window Care</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
